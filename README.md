@@ -9,12 +9,8 @@
         </picture>
       </a>
     </td>
-  </tr>
-  <tr>
     <td width="30%" align="center">
-      <p><a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Doto&weight=500&size=22&pause=1000&color=3CF700&center=true&repeat=false&width=435&lines=Python" alt="Typing SVG" /></a></p>
-      <p><a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Doto&weight=500&size=22&pause=1000&color=3CF700&center=true&repeat=false&width=435&lines=PHP+%2B+MySQL" alt="Typing SVG" /></a></p>
-      <p><a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Doto&weight=500&size=22&pause=1000&color=3CF700&center=true&repeat=false&width=435&lines=HTML5+%2B+JS+%2B+CSS" alt="Typing SVG" /></a></p>
+      <p><a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Doto&weight=500&size=28&duration=2000&color=3CF700&center=true&multiline=true&repeat=false&width=300&height=115&lines=Python;PHP+%2B+MySQL;HTML5+%2B+JS+%2B+CSS" alt="Typing SVG" /></a></p>
     </td>
   </tr>
 </table>
