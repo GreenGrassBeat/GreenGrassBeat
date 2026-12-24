@@ -9,8 +9,9 @@
         </picture>
       </a>
     </td>
-    <td width="30%">
-      PHP/MySQL + HTML5+JS+CSS
+    <td width="30%" align="center">
+      <h3>PHP + MySQL</h3>
+      <h4>HTML5 + JS + CSS</h4>
     </td>
   </tr>
 </table>
