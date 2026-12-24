@@ -10,6 +10,7 @@
       </a>
     </td>
     <td width="30%" align="center">
+      <h2>Python</h2>
       <h3>PHP + MySQL</h3>
       <h4>HTML5 + JS + CSS</h4>
     </td>
