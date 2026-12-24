@@ -10,7 +10,13 @@
       </a>
     </td>
     <td width="30%" align="center">
-      <p><a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Doto&weight=500&size=28&duration=2000&color=3CF700&center=true&multiline=true&repeat=false&width=300&height=115&lines=Python;PHP+%2B+MySQL;HTML5+%2B+JS+%2B+CSS" alt="Typing SVG" /></a></p>
+      <a href="https://git.io/typing-svg">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Doto&weight=500&size=28&duration=1500&pause=250&delay=250&color=3CF700&center=true&multiline=true&repeat=false&width=300&height=115&lines=Python;PHP+%2B+MySQL;HTML5+%2B+JS+%2B+CSS">
+          <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=Doto&weight=600&size=28&duration=1500&pause=250&delay=250&color=000000&center=true&multiline=true&repeat=false&width=300&height=115&lines=Python;PHP+%2B+MySQL;HTML5+%2B+JS+%2B+CSS">
+          <img alt="Readme Typing SVG by DenverCoder1" src="https://git.io/typing-svg">
+        </picture>
+      </a>
     </td>
   </tr>
 </table>
