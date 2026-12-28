@@ -3,8 +3,8 @@
     <td width="70%">
       <a href="https://usageatlas.com">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://usageatlas.com/api/cards/greengrassbeat/heatmap.svg?theme=dark">
-          <source media="(prefers-color-scheme: light)" srcset="https://usageatlas.com/api/cards/greengrassbeat/heatmap.svg?theme=light">
+          <source media="(prefers-color-scheme: dark)" srcset="https://usageatlas.com/api/cards/greengrassbeat/heatmap.svg?theme=dark&v=2">
+          <source media="(prefers-color-scheme: light)" srcset="https://usageatlas.com/api/cards/greengrassbeat/heatmap.svg?theme=light&v=2">
           <img alt="AI Coding Activity on UsageAtlas" src="https://usageatlas.com">
         </picture>
       </a>
